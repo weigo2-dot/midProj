@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Admin-specific placeholder contrast for dark form fields */
+.admin-root input::placeholder,
+.admin-root textarea::placeholder {
+	color: #ffffff !important;
+	opacity: 1 !important;
+}
+
+/* Vendor-specific placeholders and utility-class targets for admin */
+.admin-root input::-webkit-input-placeholder,
+.admin-root textarea::-webkit-input-placeholder,
+.admin-root input::-moz-placeholder,
+.admin-root textarea::-moz-placeholder,
+.admin-root input:-ms-input-placeholder,
+.admin-root textarea:-ms-input-placeholder,
+.admin-root input::-ms-input-placeholder,
+.admin-root textarea::-ms-input-placeholder,
+.admin-root input::placeholder,
+.admin-root textarea::placeholder,
+.admin-root .placeholder-slate-500::placeholder,
+.admin-root .placeholder-slate-400::placeholder,
+.admin-root .placeholder-gray-500::placeholder {
+	color: #ffffff !important;
+	opacity: 1 !important;
+}
